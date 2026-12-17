@@ -36,7 +36,7 @@ ghost@void:~$ systemctl status ghost
 | repo | what it does |
 |:-----|:-------------|
 | **[chaos-trader](https://github.com/AIEngineerX/chaos-trader)** | Solana trader-agent research stack: reads wallets, ranks tokens, paper-trades, ships agent skills. Never signs a transaction. `pip install chaos-trader`<br><sub>Python · Solana · Agent Skills</sub> |
-| **[BagsWorld](https://github.com/AIEngineerX/BagsWorld)** | 17 agents. 17 roles. one economy. · [bagsworld.app](https://www.bagsworld.app)<br><sub>TypeScript · ElizaOS · Solana</sub> |
+| **[BagsWorld](https://github.com/AIEngineerX/BagsWorld)** | 17 agents. 17 roles. one economy.<br><sub>TypeScript · ElizaOS · Solana</sub> |
 | **[pvf](https://github.com/AIEngineerX/pvf)** | pump.fun vs fomo as a live 3D battlefield. Every soldier is a real Solana trade.<br><sub>TypeScript · Three.js · Solana</sub> |
 | **[meme-scene-explorer](https://github.com/AIEngineerX/meme-scene-explorer)** | One meme still in, a 15-second cinematic restage out. The subject stays frozen; only the camera moves.<br><sub>Python · Agent Skills · Higgsfield</sub> |
 | **[XGlass](https://github.com/AIEngineerX/XGlass)** | Finds X accounts that copied your profile picture and name, plus a measured writeup of why picture-first search fails.<br><sub>Python · pHash · OSINT</sub> |
